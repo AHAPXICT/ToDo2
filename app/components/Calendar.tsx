@@ -21,7 +21,7 @@ export default function Calendar({days, selectedMonth}: { days: Date[], selected
             bgcolor: 'divider',
             border: 1,
             borderColor: 'divider',
-            borderRadius: 5,
+            borderRadius: 2,
             overflow: 'hidden',
             fontSize: 'small',
         }}>

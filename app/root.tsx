@@ -13,6 +13,9 @@ import { theme } from "./theme";
 import {CssBaseline} from "@mui/material";
 import {ThemeProvider} from "@mui/material/styles";
 import Home from "~/routes/home";
+import {Header} from "~/components/Header";
+import {Box} from "@mui/system";
+import {SideBarMenu} from "~/components/SideBar";
 
 export const links: Route.LinksFunction = () => [
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -48,9 +51,14 @@ export function Layout({ children }: { children: React.ReactNode }) {
 export default function App() {
   return (
       <ThemeProvider theme={theme}>
-          <CssBaseline />
-          <Outlet />
-          {/*<Home />*/}
+          <CssBaseline>
+              <Header />
+              <Box sx={{display: "flex", flexDirection: "row", justifyContent: 'stretch'}}>
+                  <SideBarMenu />
+                  <Outlet />
+              </Box>
+          </CssBaseline>
+
       </ThemeProvider>
   );
 }

@@ -20,7 +20,7 @@ export const theme = createTheme({
         },
         lightenBackground: {
             main: lightenBackground,
-            light: lighten(lightenBackground, 0.2),
+            light: '#fcfcfa',
             dark: darken(lightenBackground, 0.2),
         },
         background: {
@@ -33,6 +33,14 @@ export const theme = createTheme({
         },
         divider: "#e0dfda",
     },
+    shape: {
+        borderRadius: 8
+    },
+    typography: {
+        button: {
+            textTransform: "none",
+        }
+    }
 });
 
 

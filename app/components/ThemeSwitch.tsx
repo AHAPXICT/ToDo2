@@ -1,7 +1,7 @@
 import {FormControlLabel, Radio, RadioGroup, useColorScheme} from "@mui/material";
 import {Box} from "@mui/system";
 
-export function ThemeSwitcher() {
+export function ThemeSwitch() {
 
     const {mode, setMode} = useColorScheme()
     if (!mode) return null
